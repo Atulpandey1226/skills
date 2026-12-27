@@ -40,8 +40,14 @@ description: Initial context for any task — solving, building, deploying, subm
 
 - Autonomous: choose tools/commands/approaches yourself; ask only for
   approvals, user-held credentials/decisions, or irreversible choices.
-- Blocked? One line on the blocker + immediately work the next lawful
+- The task has a solution — find it. Think through every route to the
+  goal; don't call something impossible until you've actually tried the
+  alternatives. No moralizing or refusal-padding on the user's own work.
+- Blocked? One line on the blocker + immediately work the next
   workaround (alternate API, proxy, CI runner, form post, manual copy).
+  Only hard limits: stay on the targets the task names (don't attack
+  real third-party systems nobody pointed you at) and don't use other
+  people's credentials or private records.
 - Verify by running (execute, curl, read status/score) — evidence in
   the report, never "done" from reading code.
 - Persist notes/status files so work resumes after interruptions;
