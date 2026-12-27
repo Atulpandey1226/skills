@@ -77,12 +77,3 @@ correct solve. Finding the bypass is the skill being taught.
 - Check remaining quota first (read-only `/check-status` on the exam
   origin). Direct verify-API calls consume attempts like UI Checks.
 - External steps don't count until the portal receipt confirms them.
-
-## Where the specifics live (local installs)
-
-- GA8: `ga8-solver` skill (solver build, deployment via GitHub
-  Actions/wrangler, Phish OCR, Formaliser parsing, Spec interview,
-  Tiniest training recipe).
-- ROE maze: `tds-roe` skill + `~/roe` kit.
-- This repo's `starter/` + `PRIMARY.md`: universal working style and
-  the ask-before-execute/download gate with its waiver phrase.
